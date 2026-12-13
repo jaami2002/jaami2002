@@ -11,10 +11,9 @@ IT Coordinator at a manufacturing company in Colombo, Sri Lanka, moving into dat
 - ⚡ Fun fact: I worked in hospitality management and administration before moving into software
 
 ### Tools
-Python, SQL, MySQL, SQL Server, Tableau, Excel VBA, JavaScript, Node.js, PHP
+Python, SQL, MySQL, SQL Server, Tableau, Excel VBA, JavaScript, Node.js, PHP, Power Bi
 
-### Featured project
-[Production Data Pipeline](https://github.com/jaami2002/production-data-pipeline): a Python and SQL ETL pipeline with data validation, a star schema, reports and tests. Uses synthetic data.
+
 <!---
 jaami2002/jaami2002 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
